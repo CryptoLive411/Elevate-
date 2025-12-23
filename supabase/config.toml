@@ -1,0 +1,43 @@
+project_id = "nbeamhsfaxdfzthohkbp"
+
+[functions.ai-coach]
+verify_jwt = false
+
+[functions.create-mentor-booking]
+verify_jwt = false
+
+[functions.ai-message-assist]
+verify_jwt = false
+
+[functions.ai-university-recommend]
+verify_jwt = false
+
+[functions.fetch-universities]
+verify_jwt = false
+
+[functions.ai-mentor-match]
+verify_jwt = false
+
+[functions.scrape-showcases]
+verify_jwt = false
+
+[functions.create-showcase-payment]
+verify_jwt = false
+
+[functions.calculate-fit-index]
+verify_jwt = false
+
+[functions.generate-ai-resume]
+verify_jwt = false
+
+[functions.ai-suggest-follows]
+verify_jwt = false
+
+[functions.fetch-university-logos]
+verify_jwt = false
+
+[functions.delete-user-account]
+verify_jwt = false
+
+[functions.import-all-universities]
+verify_jwt = false
